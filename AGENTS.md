@@ -43,3 +43,7 @@ Project guidance for `ai-mini-linux` (a small Linux system-info Bash script).
 
 - Commits and PRs made with AI assistance must include the line `Assisted-by: OpenCode (<model>)` in the commit message.
 - AI-generated pull requests must carry the `ai-assisted` label and must state which AI model was used.
+
+## Skills
+
+- If a skill's instructions contradict these rules, AGENTS.md always wins.
