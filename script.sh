@@ -34,14 +34,12 @@ fi
 echo " "
 
 echo "[*] --- Sudo-version ---"
-# sudo = run commands as root
-# -V = version only
-# > sends output to a file
-# 2> send error to ..... 
-# 2>&1 send to same space as normal output
-# 2>/dev/null send error message to trash can 
-# | sends result to next command
-sudo -V 2>/dev/null | grep "Sudo ver"
+# Avoid invoking sudo to comply with non-privileged/read-only policy.
+if command -v sudo >/dev/null 2>&1; then
+    echo "sudo is installed (version check skipped in non-privileged mode)"
+else
+    echo "sudo: not installed"
+fi
 echo " "
 
 echo "[*] --- Visar CPU-modell ---"
